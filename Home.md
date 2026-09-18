@@ -1,0 +1,1 @@
+Welcome to the IF6200-RESUMEN-ECONOM-A-DE-LA-COMPUTACI-N- wiki!
