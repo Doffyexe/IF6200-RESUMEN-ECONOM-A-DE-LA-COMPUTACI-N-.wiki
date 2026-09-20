@@ -1107,7 +1107,7 @@ A mediados de los ochenta los miembros **disintieron sobre los niveles de produc
 
 **17.** Tierra y edificios son ejemplos de:
 - A) Factores variables
-- B) Factores fijos, cuyas cantidades no se pueden alterar aunque las condiciones del mercado lo exijan
+- B) Factores fijos
 - C) Costos hundidos recuperables
 - D) Bienes finales
 
