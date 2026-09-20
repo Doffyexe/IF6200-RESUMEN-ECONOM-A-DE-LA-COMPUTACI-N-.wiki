@@ -1141,7 +1141,7 @@ A mediados de los ochenta los miembros **disintieron sobre los niveles de produc
 
 **22.** La utilidad económica es:
 - A) Mayor que la contable, porque incluye ingresos adicionales
-- B) Menor que la contable, porque resta todos los costos de oportunidad (explícitos e implícitos)
+- B) Menor que la contable, porque resta todos los costos de oportunidad 
 - C) Igual a la contable en todos los casos
 - D) Independiente de los costos de oportunidad
 
@@ -1177,7 +1177,7 @@ A mediados de los ochenta los miembros **disintieron sobre los niveles de produc
 
 **28.** ¿Dónde corta la curva de costo marginal a la de costo total promedio?
 - A) En su punto máximo
-- B) En su punto mínimo, es decir, en la escala eficiente
+- B) En su punto mínimo
 - C) Siempre en el origen
 - D) Nunca se cruzan
 
@@ -1229,13 +1229,13 @@ A mediados de los ochenta los miembros **disintieron sobre los niveles de produc
 
 **36.** Si en una empresa competitiva el ingreso marginal supera al costo marginal, la empresa debe:
 - A) Disminuir la producción
-- B) Aumentar la producción, porque cada unidad extra agrega más ingreso que costo
+- B) Aumentar la producción
 - C) Mantener la producción sin cambios
 - D) Salir del mercado
 
 **37.** En la empresa competitiva, la curva de oferta corresponde a:
 - A) La curva de costo total promedio
-- B) La curva de costo marginal (en su tramo relevante)
+- B) La curva de costo marginal 
 - C) La curva de demanda del mercado
 - D) La curva de ingreso promedio
 
