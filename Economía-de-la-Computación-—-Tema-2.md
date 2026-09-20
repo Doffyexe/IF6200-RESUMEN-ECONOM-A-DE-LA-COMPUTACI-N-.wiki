@@ -1293,7 +1293,7 @@ A mediados de los ochenta los miembros **disintieron sobre los niveles de produc
 
 **46.** El verdadero costo social del monopolio es:
 - A) La utilidad que obtiene la empresa
-- B) La pérdida irrecuperable de la eficiencia: los intercambios mutuamente beneficiosos que no ocurren porque P > CMg
+- B) La pérdida irrecuperable de la eficiencia
 - C) El pago de salarios elevados a sus gerentes
 - D) La inversión que realiza en publicidad
 
@@ -1321,7 +1321,7 @@ A mediados de los ochenta los miembros **disintieron sobre los niveles de produc
 
 **50.** En el equilibrio de largo plazo de la competencia monopolística se cumple simultáneamente que:
 - A) P = CMg y P > CTP
-- B) P > CMg y P = CTP, con la curva de demanda tangente al costo total promedio
+- B) P > CMg y P = CTP
 - C) P = CMg y P = CTP
 - D) P < CMg y P < CTP
 
